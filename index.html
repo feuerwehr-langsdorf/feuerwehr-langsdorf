@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freiwillige Feuerwehr Langsdorf</title>
+  <meta name="description" content="Freiwillige Feuerwehr Langsdorf – Einsatzabteilung, Jugend- und Minifeuerwehr und Feuerwehrverein in Lich-Langsdorf. Termine, Mitmachen, Kontakt.">
+  <link rel="icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-inner">
+    <a href="#" class="brand"><img src="img/logo.png" alt="" width="36" height="40">Feuerwehr Langsdorf</a>
+    <nav>
+      <a href="#termine">Termine</a>
+      <a href="#mitmachen">Mitmachen</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero wrap">
+    <img class="hero-logo" src="img/logo.png" alt="Logo der Freiwilligen Feuerwehr Langsdorf" width="536" height="600">
+    <div>
+      <h1>Freiwillige Feuerwehr Langsdorf</h1>
+      <p class="lead">Wir helfen, wenn es brennt oder ein Unfall passiert ist – und wir sind ein fester Teil des Dorflebens.</p>
+      <p>Von der Minifeuerwehr bis zur Alters- und Ehrenabteilung hat die Feuerwehr jeder Generation etwas zu bieten. Außerdem richten wir regelmäßig die Kirmes, das Brunnenfest und andere Feste aus.</p>
+      <p class="links"><a href="https://feuerwehr.lich.de/einsaetze">Unsere Einsätze →</a></p>
+    </div>
+  </section>
+
+  <section id="termine" class="wrap">
+    <h2>Termine</h2>
+
+    <!-- Wird automatisch aus termine.txt (nächste "Veranstaltung") und plakat.jpg gefüllt. -->
+    <div class="next" id="next" hidden>
+      <a href="plakat.jpg" id="next-poster-link"><img id="next-poster" alt="Plakat zur nächsten Veranstaltung"></a>
+      <div>
+        <p class="kicker">Nächste Veranstaltung</p>
+        <h3 id="next-title"></h3>
+        <p class="when" id="next-when"></p>
+      </div>
+    </div>
+
+    <!-- Die Termine stehen in termine.txt – bitte nur dort ändern. -->
+    <div id="dates"><noscript><p>Bitte JavaScript aktivieren, um die Termine zu sehen.</p></noscript></div>
+    <p class="hint">Die Übungstermine der Abteilungen stehen in den <a href="#downloads">Übungsplänen</a>.</p>
+  </section>
+
+  <section id="mitmachen" class="wrap">
+    <h2>Mitmachen</h2>
+    <div class="cards">
+      <div class="card">
+        <p class="age">ab 6 Jahren</p>
+        <h3><a href="https://feuerwehr.lich.de/mf-langsdorf">Minifeuerwehr</a></h3>
+        <p>Am Strahlrohr üben und schon einiges über die Arbeit der „großen“ Feuerwehrleute lernen – dazu Brandschutz- und Verkehrserziehung und jede Menge Spiel und Spaß.</p>
+      </div>
+      <div class="card">
+        <p class="age">ab 10 Jahren</p>
+        <h3><a href="https://feuerwehr.lich.de/jf-langsdorf">Jugendfeuerwehr</a></h3>
+        <p>Feuerwehrtechnische Ausbildung, aber der Spaß kommt nicht zu kurz: Ausflüge (z.&nbsp;B. in Freizeitparks) und Freizeiten (z.&nbsp;B. am Edersee) runden das Programm ab.</p>
+      </div>
+      <div class="card">
+        <p class="age">ab 17 Jahren</p>
+        <h3><a href="https://feuerwehr.lich.de/abteilungen/langsdorf">Einsatzabteilung</a></h3>
+        <p>Ein Hobby, das mehr ist als ein Hobby. Als Teil der Feuerwehr der Stadt Lich rücken wir aus, wenn in Langsdorf und Umgebung Menschen, Sachwerte oder die Umwelt in Gefahr sind. Mit über vierzig Feuerwehrfrauen und -männern sind wir die zweitgrößte Einsatzabteilung im Licher Stadtgebiet. Auch jenseits der 30 ist es nicht zu spät, um einzusteigen.</p>
+      </div>
+      <div class="card">
+        <p class="age">für alle</p>
+        <h3>Feuerwehrverein</h3>
+        <p>Der Freiwillige Feuerwehr Langsdorf e.&nbsp;V. fördert Feuerwehr- und Jugendarbeit und das Dorfleben: Er organisiert im Wechsel Kirmes und Brunnenfest, dazu Ausflugsfahrten und Wanderungen. <a href="downloads/FFW_Mitgliedsantrag.pdf">Mitglied werden →</a></p>
+      </div>
+    </div>
+    <p>Bei Fragen rund um die Feuerwehr wende dich an die <a href="#kontakt">Wehrführung</a>, bei Vereinsangelegenheiten an den <a href="#kontakt">Vorsitzenden des Vereins</a>.</p>
+  </section>
+
+  <section id="downloads" class="wrap">
+    <h2>Downloads</h2>
+    <ul class="files">
+      <li><a href="downloads/UebungsplanEinsatzabteilung.pdf">Übungsplan Einsatzabteilung</a> <span>PDF</span></li>
+      <li><a href="downloads/UebungsplanJFW.pdf">Übungsplan Jugendfeuerwehr</a> <span>PDF</span></li>
+      <li><a href="downloads/UebungsplanMinifeuerwehr.pdf">Übungsplan Minifeuerwehr</a> <span>PDF</span></li>
+      <li><a href="downloads/FFW_Mitgliedsantrag.pdf">Aufnahmeantrag Feuerwehrverein</a> <span>PDF</span></li>
+    </ul>
+  </section>
+
+  <section id="kontakt" class="wrap">
+    <h2>Kontakt</h2>
+    <dl class="contacts">
+      <dt>Wehrführer</dt>
+      <dd>Nico Baumann · <a href="mailto:wehrfuehrung.langsdorf@feuerwehr.lich.de">wehrfuehrung.langsdorf@feuerwehr.lich.de</a></dd>
+      <dt>Stellv. Wehrführer</dt>
+      <dd>Oliver Schauermann · <a href="mailto:wehrfuehrung.langsdorf@feuerwehr.lich.de">wehrfuehrung.langsdorf@feuerwehr.lich.de</a> · <a href="tel:+491608452105">0160 8452105</a></dd>
+      <dt>1. Vorsitzender Verein</dt>
+      <dd>Daniel Jung · <a href="mailto:d.jung-lich@t-online.de">d.jung-lich@t-online.de</a> · <a href="tel:+496404668333">06404 668333</a> · <a href="tel:+491726169024">0172 6169024</a></dd>
+      <dt>2. Vorsitzender Verein</dt>
+      <dd>Tobias Schäfer · <a href="tel:+496404928687">06404 928687</a> · <a href="tel:+491703630568">0170 3630568</a></dd>
+      <dt>Jugendfeuerwehrwart</dt>
+      <dd>Max Mückstein · <a href="mailto:jugendfeuerwehr.langsdorf@feuerwehr.lich.de">jugendfeuerwehr.langsdorf@feuerwehr.lich.de</a> · <a href="tel:+491727815077">0172 7815077</a></dd>
+      <dt>Stellv. Jugendfeuerwehrwart</dt>
+      <dd>Mika Angrabeit · <a href="mailto:jugendfeuerwehr.langsdorf@feuerwehr.lich.de">jugendfeuerwehr.langsdorf@feuerwehr.lich.de</a></dd>
+      <dt>Minifeuerwehrwart</dt>
+      <dd>Petra Baumann · <a href="mailto:minifeuerwehr.langsdorf@feuerwehr.lich.de">minifeuerwehr.langsdorf@feuerwehr.lich.de</a></dd>
+    </dl>
+    <p class="hint">Im Notfall immer die <strong>112</strong> wählen.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Freiwillige Feuerwehr Langsdorf e.&nbsp;V.</span>
+    <a href="impressum.html">Impressum &amp; Datenschutz</a>
+  </div>
+</footer>
+
+<script src="termine.js"></script>
+</body>
+</html>

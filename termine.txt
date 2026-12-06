@@ -1,0 +1,25 @@
+# ================================================================
+#  TERMINE DER FREIWILLIGEN FEUERWEHR LANGSDORF
+# ================================================================
+#
+#  Eine Zeile pro Termin, die Teile durch | trennen:
+#
+#    Datum | Uhrzeit | Was und wo | Veranstaltung
+#
+#  - Datum als 23.05.2027 (der Wochentag kommt automatisch dazu)
+#  - Uhrzeit darf auch leer bleiben
+#  - "Veranstaltung" am Ende nur bei Terminen, die oben groß mit
+#    Plakat angekündigt werden sollen (z. B. Kirmes, Brunnenfest).
+#    Gezeigt wird immer die nächste davon.
+#  - Reihenfolge ist egal, die Seite sortiert selbst.
+#  - Vergangene Termine werden automatisch grau und
+#    verschwinden im neuen Jahr von selbst.
+#  - Zeilen mit # am Anfang sind nur Notizen und werden nicht angezeigt.
+#
+#  Beispiele (zum Benutzen das # am Anfang entfernen):
+#
+# 23.05.2027 | 14:00 | Brunnenfest, Dorfplatz Langsdorf | Veranstaltung
+# 12.06.2027 | 10:00 | Tag der offenen Tür, Feuerwehrhaus
+#
+# ================================================================
+
