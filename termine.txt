@@ -18,7 +18,7 @@
 #
 #  Beispiele (zum Benutzen das # am Anfang entfernen):
 #
-# 23.05.2027 | 14:00 | Brunnenfest, Dorfplatz Langsdorf | Veranstaltung
+# 23.05.2027 | 17:00 | Brunnenfest, Dorfplatz Langsdorf | Veranstaltung
 # 12.06.2027 | 10:00 | Tag der offenen Tür, Feuerwehrhaus
 #
 # ================================================================
